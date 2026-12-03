@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-02T15:26:37Z",
+    "generated": "2026-12-03T17:49:34Z",
     "source": "NTSB Public API GetCasesByDateRangeV2",
     "count": 33618,
     "progress_years": [
@@ -67,8 +67,8 @@
       "city": "Dayton",
       "state": "OR",
       "country": "USA",
-      "lat": null,
-      "lon": null,
+      "lat": 45.192001,
+      "lon": -123.11533,
       "highestInjury": "Fatal",
       "fatal": 3,
       "serious": 0,
@@ -81,7 +81,7 @@
       "operator": null,
       "status": "Ongoing",
       "reportStatus": "Ongoing",
-      "summary": "Aviation Accident — Dayton, OR",
+      "summary": "Aviation Accident — McMinnville, OR",
       "probableCause": "Under investigation.",
       "docketUrl": "https://data.ntsb.gov/Docket/?ProjectID=WPR27FA025",
       "reportUrl": null,
@@ -92,7 +92,7 @@
       "investigationClass": "Class 3",
       "reportType": "Approved by Office Director",
       "investigationPage": null,
-      "prelimNarrative": null,
+      "prelimNarrative": "On October 29, 2026, about 1410 Pacific daylight time, a Robinson R22 Beta, N501HL and an Airbus AS350B3, N704RH were substantially damaged when they collided midair near McMinnville, Oregon. The pilot of the AS350B3 was fatally injured. The flight instructor and pilot receiving instruction of the R22 Beta were fatally injured. AS30B3 was operated as a Title 14 Code of Federal Regulations Part 91 flight test flight. R22 Beta was operated as a Title 14 Code of Federal Regulations Part 91 instructional flight. A flight instructor operating in the traffic pattern at McMinnville Municipal Airport (MMV), McMinnville, Oregon, reported that while on final approach to runway 35, she heard a radio transmission from the pilots of the R22 Beta on the common traffic advisory frequency (CTAF), during which the pilot announced the helicopter's position east of the airport and intentions to continue inbound toward the airport. She did not recall hearing any other radio transmissions from other aircraft. After hearing the transmission, she visually located the R22 Beta approaching the airport and then observed a second helicopter behind it, in close proximity. Although she did not recall observing the actual collision, she subsequently observed the R22 Beta descend and impact terrain, followed by the second helicopter’s descent and impact with terrain a few seconds later. Multiple witnesses observed a mid-air collision between a red helicopter and a green helicopter near Oregon Route 233 and a hazelnut orchard, just east of MMV. Witnesses reported that weather conditions were clear enough to maintain visual contact with both helicopters, with no rain or significant fog present. Accounts varied regarding the helicopters' exact flight paths immediately before the collision, however, witnesses consistently reported that the aircraft were operating at a relatively low altitude, estimated between about 100 and 200 feet above ground level (agl), and in close proximity to one another, prior to impact. Witnesses described the helicopters colliding in flight, spinning together briefly before separating, and subsequently descending to the ground. A review of preliminary ADS-B flight track data for AS350B3 showed the flight beginning approximately 0.5 miles northwest of MMV at 1351:32, at an altitude of about 550 ft mean sea level (msl). The helicopter proceeded on a northeasterly heading and climbed to approximately 1,000 ft msl. At about 1354:10, the helicopter turned to a northerly heading and continued climbing to approximately 1,200 ft msl. At about 1356:32, the flight track indicated the helicopter began descending and executed a left turn to a westerly heading toward Chehalem Airpark (17S), Newberg, Oregon. ADS-B contact was lost at 1356:55 at an altitude of about 550 ft msl, approximately 0.7 miles east of 17S. The flight track was reestablished at 1359:15, approximately 1 mile east of 17S, at an altitude of about 700 ft msl. The helicopter continued on a westerly heading, climbed to approximately 900 ft msl, and proceeded toward Sportsman Airpark (2S6), Newberg, Oregon. The flight track data showed the helicopter overflew 2S6, entered the right downwind leg for runway 35, landed, and subsequently departed on a southwesterly heading toward MMV. While proceeding southwest, the helicopter climbed to approximately 1,000 ft msl. At 1407:36, the helicopter descended to about 700 ft msl and continued on a southwesterly course until ADS-B contact was lost at 1409:27 at an altitude of about 500 ft msl about 1 mile east of MMV. There was no ADS-B flight track data available for R22 Beta. According to the operator, the transmission of the helicopter’s ADS-B out signal was intermittent. Examination of the accident site revealed that both helicopters impacted an open field approximately 1 mile east of MMV and came to rest on westerly headings at an elevation of about 165 ft. The wreckage was distributed along a debris field about 900 ft long by 800 ft wide, oriented on a heading of about 255°. The main wreckage of either helicopter came to rest about 520 ft apart. Debris distributed throughout the debris field included aluminum skin, main rotor blade fragments, foam, and plexiglass. The R22 Beta came to rest inverted, and the AS350B3 came to rest on its right side. All major structural components from both helicopters were identified within the debris field. The wreckages of both helicopters were recovered to a secure location for further examination. ",
       "factualNarrative": null,
       "analysisNarrative": null,
       "findings": null,
