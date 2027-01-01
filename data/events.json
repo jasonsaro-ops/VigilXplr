@@ -1,9 +1,10 @@
 {
   "meta": {
-    "generated": "2026-12-31T21:46:38Z",
+    "generated": "2027-01-01T02:27:09Z",
     "source": "NTSB Public API GetCasesByDateRangeV2",
     "count": 33618,
     "progress_years": [
+      2027,
       2026,
       2025,
       2024,
